@@ -1,4 +1,3 @@
-Welcome to the TR_GRAFKOM_I_12 wiki!
 #include<windows.h>
 #ifdef __APPLE__
 #include <GLUT/glut.h>
